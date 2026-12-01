@@ -1,0 +1,15 @@
+{
+  "name": "primary:qeeh_web_final",
+  "type": "generic",
+  "sizeBytes": 197243,
+  "fileCount": 12,
+  "languages": ["JavaScript", "Python", "HTML", "CSS"],
+  "buildFiles": [],
+  "buildSystem": "فحص المصدر فقط",
+  "buildReason": "لم يتم العثور على ملف بناء معروف",
+  "preflightChecks": ["التحقق من نوع المشروع وملفات التعريف", "حفظ المصدر وتقرير سبب عدم وجود نظام بناء معروف", "استبعاد أسماء ملفات الاعتماد المعروفة قبل الرفع"],
+  "sourceFiles": 5,
+  "testFiles": 0,
+  "intelligenceScore": 77,
+  "buildCommand": "حفظ ملفات المشروع"
+}
